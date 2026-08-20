@@ -1,0 +1,695 @@
+[
+{
+  "parent": "makeup",
+  "parent_url": "https://www.nykaa.com/sp/makeup-clp-desktop/makeup",
+  "child": "Face",
+  "child_url": "https://www.nykaa.com/makeup/face/c/13?ptype=lst&id=13&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "makeup",
+  "parent_url": "https://www.nykaa.com/sp/makeup-clp-desktop/makeup",
+  "child": "Eyes",
+  "child_url": "https://www.nykaa.com/makeup/eyes/c/14?ptype=lst&id=14&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "makeup",
+  "parent_url": "https://www.nykaa.com/sp/makeup-clp-desktop/makeup",
+  "child": "Makeup Kits & Combos",
+  "child_url": "https://www.nykaa.com/makeup/makeup-kits-combos/c/22670                                    ?ptype=lst&id=14&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "makeup",
+  "parent_url": "https://www.nykaa.com/sp/makeup-clp-desktop/makeup",
+  "child": "Lips",
+  "child_url": "https://www.nykaa.com/makeup/lips/c/15?ptype=lst&id=15&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "makeup",
+  "parent_url": "https://www.nykaa.com/sp/makeup-clp-desktop/makeup",
+  "child": "Nails",
+  "child_url": "https://www.nykaa.com/makeup/nails/c/16?ptype=lst&id=16&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "makeup",
+  "parent_url": "https://www.nykaa.com/sp/makeup-clp-desktop/makeup",
+  "child": "Tools & Brushes",
+  "child_url": "https://www.nykaa.com/makeup/tools-brushes/c/217",
+  "status": "pending"
+},
+{
+  "parent": "makeup",
+  "parent_url": "https://www.nykaa.com/sp/makeup-clp-desktop/makeup",
+  "child": "Multi-Functional Makeup Palettes",
+  "child_url": "https://www.nykaa.com/makeup/multi-functional-makeup-palettes/c/25593",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Moisturizers",
+  "child_url": "https://www.nykaa.com/skin/moisturizers/c/8393",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Serums",
+  "child_url": "https://www.nykaa.com/skin/serums/c/73006",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Cleansers",
+  "child_url": "https://www.nykaa.com/skin/cleansers/c/8378",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Masks",
+  "child_url": "https://www.nykaa.com/skin/masks/c/8399",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Toners",
+  "child_url": "https://www.nykaa.com/skin/toners-mists/c/8391",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Body Care",
+  "child_url": "https://www.nykaa.com/skin/body-care/c/8417",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Hands & Feet",
+  "child_url": "https://www.nykaa.com/skin/hands-feet/c/8431",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "CSMS by Nykaa",
+  "child_url": "https://www.nykaa.com/csms-quiz/lp?v2",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Specialised Skincare",
+  "child_url": "https://www.nykaa.com/skin/specialised-skincare/c/25754",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Eye Care",
+  "child_url": "https://www.nykaa.com/skin/eye-care/c/8402",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Lip Care",
+  "child_url": "https://www.nykaa.com/skin/lip-care/c/8408",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Sun Care",
+  "child_url": "https://www.nykaa.com/skin/sun-care/c/8428",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Kits & Combos",
+  "child_url": "https://www.nykaa.com/skin/kits-combos/c/8435",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Skin Tools",
+  "child_url": "https://www.nykaa.com/skin/skin-tools/c/25758",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Skin Supplements",
+  "child_url": "https://www.nykaa.com/skin/skin-supplements/c/24046",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Neck Creams",
+  "child_url": "https://www.nykaa.com/skin/neck-creams/c/8412",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Korean Beauty",
+  "child_url": "https://www.nykaa.com/korean-beauty/c/30710?redirectpath=slug",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "Shop By Concern",
+  "child_url": "https://www.nykaa.com/skin/shop-by-concern/c/8440",
+  "status": "pending"
+},
+{
+  "parent": "skin",
+  "parent_url": "https://www.nykaa.com/sp/skin-native-desktop/skin",
+  "child": "New Launches",
+  "child_url": "https://www.nykaa.com/skin/new-launches/c/9176?root=nav_2",
+  "status": "pending"
+},
+{
+  "parent": "hair",
+  "parent_url": "https://www.nykaa.com/sp/hair-clp-desktop/hair",
+  "child": "hair care",
+  "child_url": "https://www.nykaa.com/hair-care/hair/c/25?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "hair",
+  "parent_url": "https://www.nykaa.com/sp/hair-clp-desktop/hair",
+  "child": "Tools & Accessories",
+  "child_url": "https://www.nykaa.com/hair-care/tools-and-accessories/c/219?ptype=lst&id=219&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "hair",
+  "parent_url": "https://www.nykaa.com/sp/hair-clp-desktop/hair",
+  "child": "Hair Styling",
+  "child_url": "https://www.nykaa.com/hair-care/hair-styling/c/28?ptype=lst&id=28&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "hair",
+  "parent_url": "https://www.nykaa.com/sp/hair-clp-desktop/hair",
+  "child": "Shop By Hair Type",
+  "child_url": "https://www.nykaa.com/hair-care/shop-by-hair-type/c/345?ptype=lst&id=28&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "hair",
+  "parent_url": "https://www.nykaa.com/sp/hair-clp-desktop/hair",
+  "child": "Professional Brands",
+  "child_url": "https://www.nykaa.com/hair-care/professional-brand/c/11111?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "hair",
+  "parent_url": "https://www.nykaa.com/sp/hair-clp-desktop/hair",
+  "child": "Luxury Brand",
+  "child_url": "https://www.nykaa.com/hair-care/luxury-brand/c/52754",
+  "status": "pending"
+},
+{
+  "parent": "hair",
+  "parent_url": "https://www.nykaa.com/sp/hair-clp-desktop/hair",
+  "child": "Shop By Concern",
+  "child_url": "https://www.nykaa.com/hair-care/shop-by-concern/c/2058?ptype=lst&id=2058&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "hair",
+  "parent_url": "https://www.nykaa.com/sp/hair-clp-desktop/hair",
+  "child": "Hair Kits & Combos",
+  "child_url": "https://www.nykaa.com/hair-care/hair-kits-combos/c/52752",
+  "status": "pending"
+},
+{
+  "parent": "appliances",
+  "parent_url": "https://www.nykaa.com/sp/appliances/appliances",
+  "child": "Hair Styling Tools",
+  "child_url": "https://www.nykaa.com/personal-care-appliances/hair-styling-tools/c/1385?ptype=lst&id=1385&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "appliances",
+  "parent_url": "https://www.nykaa.com/sp/appliances/appliances",
+  "child": "Pro Hair Styling",
+  "child_url": "https://www.nykaa.com/personal-care-appliances/pro-hair-styling/c/31386",
+  "status": "pending"
+},
+{
+  "parent": "appliances",
+  "parent_url": "https://www.nykaa.com/sp/appliances/appliances",
+  "child": "Hair Removal Tools",
+  "child_url": "https://www.nykaa.com/personal-care-appliances/hair-removal-tools/c/1384?ptype=lst&id=1384&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "appliances",
+  "parent_url": "https://www.nykaa.com/sp/appliances/appliances",
+  "child": "Shaving Tools",
+  "child_url": "https://www.nykaa.com/personal-care-appliances/shaving-tools/c/1403?ptype=lst&id=1403&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "appliances",
+  "parent_url": "https://www.nykaa.com/sp/appliances/appliances",
+  "child": "Oral Care",
+  "child_url": "https://www.nykaa.com/personal-care-appliances/oral-care/c/29044?ptype=lst&id=1404&root=nav_3&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "appliances",
+  "parent_url": "https://www.nykaa.com/sp/appliances/appliances",
+  "child": "Face/Skin Tools",
+  "child_url": "https://www.nykaa.com/personal-care-appliances/face-skin-tools/c/1402?ptype=lst&id=1402&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "appliances",
+  "parent_url": "https://www.nykaa.com/sp/appliances/appliances",
+  "child": "Massage Tools",
+  "child_url": "https://www.nykaa.com/personal-care-appliances/massage-tools/c/6289?ptype=lst&id= 6289&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "appliances",
+  "parent_url": "https://www.nykaa.com/sp/appliances/appliances",
+  "child": "Foot Care",
+  "child_url": "https://www.nykaa.com/personal-care-appliances/foot-care/c/1406?ptype=lst&id=1406&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Bath & Shower",
+  "child_url": "https://www.nykaa.com/bath-body/bath-and-shower/c/35?ptype=lst&id=35&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Body Care",
+  "child_url": "https://www.nykaa.com/bath-body/body-care/c/36?ptype=lst&id=36&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Hands & Feet",
+  "child_url": "https://www.nykaa.com/bath-body/hands-and-feet/c/37?ptype=lst&id=37&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Feminine Hygiene",
+  "child_url": "https://www.nykaa.com/bath-body/feminine-hygiene/c/1648?ptype=lst&id=1648&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Female Grooming",
+  "child_url": "https://www.nykaa.com/bath-body/female-grooming/c/39",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Male Grooming",
+  "child_url": "https://www.nykaa.com/bath-body/men-s-grooming/c/1552?ptype=lst&id=1552&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Hygiene Essentials",
+  "child_url": "https://www.nykaa.com/bath-body/hygiene-essentials/c/1639?ptype=lst&id=1639&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Oral Care",
+  "child_url": "https://www.nykaa.com/bath-body/oral-care/c/661?ptype=lst&id=661&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Tools & Accessories",
+  "child_url": "https://www.nykaa.com/bath-body/tools-accessories/c/1643",
+  "status": "pending"
+},
+{
+  "parent": "Bath & Body",
+  "parent_url": "https://www.nykaa.com/sp/bath-and-body-desktop/bath-and-body",
+  "child": "Kits & Combos",
+  "child_url": "https://www.nykaa.com/bath-body/kits-combos/c/25329",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Skin",
+  "child_url": "https://www.nykaa.com/natural/skin/c/9565?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Skin",
+  "child_url": "https://www.nykaa.com/natural/skin/c/9565?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Body Care",
+  "child_url": "https://www.nykaa.com/natural/body-care/c/9605?ptype=lst&id=548&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Hair",
+  "child_url": "https://www.nykaa.com/natural/hair/c/9597?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Aromatherapy",
+  "child_url": "https://www.nykaa.com/natural/aromatherapy/c/9614?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Makeup",
+  "child_url": "https://www.nykaa.com/natural/makeup/c/9585?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Trending Search",
+  "child_url": "https://www.nykaa.com/natural/top-search/c/9985?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Baby Care",
+  "child_url": "https://www.nykaa.com/natural/baby-care/c/9621?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Types of Skin",
+  "child_url": "https://www.nykaa.com/natural/types-of-skin/c/9633?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "Natural",
+  "parent_url": "https://www.nykaa.com/sp/natural-native/natural?root=nav_1",
+  "child": "Shop By Concern",
+  "child_url": "https://www.nykaa.com/natural/shop-by-concern/c/9623",
+  "status": "pending"
+},
+{
+  "parent": "mom & baby",
+  "parent_url": "https://www.nykaa.com/mom-baby/c/14797",
+  "child": "Skin, Body & Hair Care",
+  "child_url": "https://www.nykaa.com/mom-baby/skin-body-hair-care/c/87220",
+  "status": "pending"
+},
+{
+  "parent": "mom & baby",
+  "parent_url": "https://www.nykaa.com/mom-baby/c/14797",
+  "child": "Diaper Essentials",
+  "child_url": "https://www.nykaa.com/mom-baby/diaper-essentials/c/87221",
+  "status": "pending"
+},
+{
+  "parent": "mom & baby",
+  "parent_url": "https://www.nykaa.com/mom-baby/c/14797",
+  "child": "Baby Accessories",
+  "child_url": "https://www.nykaa.com/mom-baby/baby-accessories/c/87223",
+  "status": "pending"
+},
+{
+  "parent": "mom & baby",
+  "parent_url": "https://www.nykaa.com/mom-baby/c/14797",
+  "child": "Baby Hygiene",
+  "child_url": "https://www.nykaa.com/mom-baby/baby-hygiene/c/87227",
+  "status": "pending"
+},
+{
+  "parent": "mom & baby",
+  "parent_url": "https://www.nykaa.com/mom-baby/c/14797",
+  "child": "Nursing & Feeding",
+  "child_url": "https://www.nykaa.com/mom-baby/nursing-feeding/c/14810",
+  "status": "pending"
+},
+{
+  "parent": "mom & baby",
+  "parent_url": "https://www.nykaa.com/mom-baby/c/14797",
+  "child": "For Moms",
+  "child_url": "https://www.nykaa.com/mom-baby/for-moms/c/87228",
+  "status": "pending"
+},
+{
+  "parent": "mom & baby",
+  "parent_url": "https://www.nykaa.com/mom-baby/c/14797",
+  "child": "Gifting",
+  "child_url": "https://www.nykaa.com/mom-baby/gifting/c/84423",
+  "status": "pending"
+},
+{
+  "parent": "Health & Wellness",
+  "parent_url": "https://www.nykaa.com/sp/wellness-desktop/wellness",
+  "child": "Shop By Concern",
+  "child_url": "https://www.nykaa.com/wellness/shop-by-concern/c/734",
+  "status": "pending"
+},
+{
+  "parent": "Health & Wellness",
+  "parent_url": "https://www.nykaa.com/sp/wellness-desktop/wellness",
+  "child": "Beauty Boosters",
+  "child_url": "https://www.nykaa.com/wellness/beauty-boosters/c/18546",
+  "status": "pending"
+},
+{
+  "parent": "Health & Wellness",
+  "parent_url": "https://www.nykaa.com/sp/wellness-desktop/wellness",
+  "child": "Daily Nutrition",
+  "child_url": "https://www.nykaa.com/wellness/daily-nutrition/c/18540",
+  "status": "pending"
+},
+{
+  "parent": "Health & Wellness",
+  "parent_url": "https://www.nykaa.com/sp/wellness-desktop/wellness",
+  "child": "Mind & Mood",
+  "child_url": "https://www.nykaa.com/wellness/mind-mood/c/91969",
+  "status": "pending"
+},
+{
+  "parent": "Health & Wellness",
+  "parent_url": "https://www.nykaa.com/sp/wellness-desktop/wellness",
+  "child": "Fitness & Recovery",
+  "child_url": "https://www.nykaa.com/wellness/fitness-recovery/c/18696",
+  "status": "pending"
+},
+{
+  "parent": "Health & Wellness",
+  "parent_url": "https://www.nykaa.com/sp/wellness-desktop/wellness",
+  "child": "Intimate Wellness",
+  "child_url": "https://www.nykaa.com/wellness/sexual-wellness/c/1655",
+  "status": "pending"
+},
+{
+  "parent": "Health & Wellness",
+  "parent_url": "https://www.nykaa.com/sp/wellness-desktop/wellness",
+  "child": "Herbal & Ayurvedic",
+  "child_url": "https://www.nykaa.com/wellness/herbal-ayurvedic/c/18568",
+  "status": "pending"
+},
+{
+  "parent": "Health & Wellness",
+  "parent_url": "https://www.nykaa.com/sp/wellness-desktop/wellness",
+  "child": "Health & Wellness Kits & Combos",
+  "child_url": "https://www.nykaa.com/wellness/health-wellness-kits-combos/c/63285",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Shaving",
+  "child_url": "https://www.nykaa.com/mens/shaving/c/1286?ptype=lst&id=1286&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Beard Care",
+  "child_url": "https://www.nykaa.com/mens/beard-care/c/1921",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Hair Care",
+  "child_url": "https://www.nykaa.com/mens/hair-care/c/1292?ptype=lst&id=1292&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Skin care",
+  "child_url": "https://www.nykaa.com/mens/skin-care/c/1300?ptype=lst&id=1300&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Bath & Body",
+  "child_url": "https://www.nykaa.com/mens/bath-body/c/1310?ptype=lst&id=1310&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Grooming Kits",
+  "child_url": "https://www.nykaa.com/mens/grooming-kits/c/6542",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Fragrance",
+  "child_url": "https://www.nykaa.com/mens/fragrance/c/1321?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Shop By Concern",
+  "child_url": "https://www.nykaa.com/mens/shop-by-concern/c/6524?root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "men",
+  "parent_url": "https://www.nykaa.com/sp/men-store/men-store?root=nav_1&dir=desc&order=popularity",
+  "child": "Wellness",
+  "child_url": "https://www.nykaa.com/mens/wellness/c/1325?ptype=lst&id=1325&root=nav_2&dir=desc&order=popularity",
+  "status": "pending"
+},
+{
+  "parent": "fragrance",
+  "parent_url": "https://www.nykaa.com/sp/fragrance-native/fragrance-store",
+  "child": "Womens Fragrance",
+  "child_url": "https://www.nykaa.com/fragrance/women/c/54",
+  "status": "pending"
+},
+{
+  "parent": "fragrance",
+  "parent_url": "https://www.nykaa.com/sp/fragrance-native/fragrance-store",
+  "child": "Mens Fragrance",
+  "child_url": "https://www.nykaa.com/fragrance/men/c/55",
+  "status": "pending"
+},
+{
+  "parent": "fragrance",
+  "parent_url": "https://www.nykaa.com/sp/fragrance-native/fragrance-store",
+  "child": "Shop by Fragrance Family",
+  "child_url": "https://www.nykaa.com/fragrance/shop-by-fragrance-family/c/18312",
+  "status": "pending"
+},
+{
+  "parent": "fragrance",
+  "parent_url": "https://www.nykaa.com/sp/fragrance-native/fragrance-store",
+  "child": "Aromatherapy",
+  "child_url": "https://www.nykaa.com/fragrance/aromatherapy/c/32962",
+  "status": "pending"
+},
+{
+  "parent": "fragrance",
+  "parent_url": "https://www.nykaa.com/sp/fragrance-native/fragrance-store",
+  "child": "Fragrance Kits & Combos",
+  "child_url": "https://www.nykaa.com/fragrance/fragrance-kits-combos/c/84424",
+  "status": "pending"
+},
+{
+  "parent": "Fashion Selects",
+  "parent_url": "https://www.nykaa.com/sp/nb-popup-homepage/lingerie-accessories-store",
+  "child": "Lingerie",
+  "child_url": "https://www.nykaa.com/lingerie-online/c/3048",
+  "status": "pending"
+},
+{
+  "parent": "Fashion Selects",
+  "parent_url": "https://www.nykaa.com/sp/nb-popup-homepage/lingerie-accessories-store",
+  "child": "Watches",
+  "child_url": "https://www.nykaa.com/watches?root=nav_2",
+  "status": "pending"
+},
+{
+  "parent": "Fashion Selects",
+  "parent_url": "https://www.nykaa.com/sp/nb-popup-homepage/lingerie-accessories-store",
+  "child": "Sunglasses",
+  "child_url": "https://www.nykaa.com/jewellery-accessories/sunglasses/c/11400",
+  "status": "pending"
+},
+{
+  "parent": "Fashion Selects",
+  "parent_url": "https://www.nykaa.com/sp/nb-popup-homepage/lingerie-accessories-store",
+  "child": "Bags",
+  "child_url": "https://www.nykaa.com/bags-footwear/bags/c/12063?",
+  "status": "pending"
+},
+{
+  "parent": "Fashion Selects",
+  "parent_url": "https://www.nykaa.com/sp/nb-popup-homepage/lingerie-accessories-store",
+  "child": "Footwear",
+  "child_url": "https://www.nykaa.com/bags-footwear/footwear/c/11917",
+  "status": "pending"
+},
+{
+  "parent": "Fashion Selects",
+  "parent_url": "https://www.nykaa.com/sp/nb-popup-homepage/lingerie-accessories-store",
+  "child": "Jewellery",
+  "child_url": "https://www.nykaa.com/jewellery-accessories/jewellery-collection/c/11517",
+  "status": "pending"
+},
+{
+  "parent": "Fashion Selects",
+  "parent_url": "https://www.nykaa.com/sp/nb-popup-homepage/lingerie-accessories-store",
+  "child": "Home",
+  "child_url": "https://www.nykaa.com/home/c/17453",
+  "status": "pending"
+},
+{
+  "parent": "Fashion Selects",
+  "parent_url": "https://www.nykaa.com/sp/nb-popup-homepage/lingerie-accessories-store",
+  "child": "Featured Brands",
+  "child_url": "https://www.nykaa.com/gadgets-and-tech-accessories?s4s654s",
+  "status": "pending"
+}
+]
