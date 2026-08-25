@@ -146,15 +146,15 @@ class GetProductUrlsSpider(scrapy.Spider):
             return self._handle_server_error(response, meta)
 
     def _extract_products(self, response, meta):
-        state_data = PreloadedStateExtractor.extract(response.text)
-        if not state_data:
+        listing_data = PreloadedStateExtractor.extract(response.text)
+        if not listing_data:
             self.logger.warning(f"No preloaded state found for: {meta['child']}")
             return
 
-        products = ProductParser.parse_products(state_data)
+        products = ProductParser.parse_products(listing_data)
 
-        total_pages = PreloadedStateExtractor.get_total_pages(state_data, response.text)
-        total_products = PreloadedStateExtractor.get_total_products(state_data)
+        total_pages = PreloadedStateExtractor.get_total_pages(listing_data, response.text)
+        total_products = PreloadedStateExtractor.get_total_products(listing_data)
         current_page = meta["page"]
 
         self.logger.info(
