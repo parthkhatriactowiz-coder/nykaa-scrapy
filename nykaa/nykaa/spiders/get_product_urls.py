@@ -1,5 +1,4 @@
 import scrapy
-import time
 from nykaa.database.connection import get_connection
 from nykaa.database.category import (
     GET_PENDING_CATEGORY_URLS,
@@ -9,81 +8,14 @@ from nykaa.utils import (
     PreloadedStateExtractor,
     ProductParser,
     URLBuilder,
-    ProxyManager,
-    ProxyLoader,
-    CookieManager,
 )
 from nykaa.items import NykaaProductItem
+from nykaa.spiders.base_spider import NykaaBaseSpider
 
 
-class GetProductUrlsSpider(scrapy.Spider):
+class GetProductUrlsSpider(NykaaBaseSpider):
     name = "get_product_urls"
-    allowed_domains = ["nykaa.com"]
-    handle_httpstatus_list = [403, 429, 500, 502, 503]
-
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
-        self.proxy_manager = ProxyManager()
-        self.cookie_manager = CookieManager()
-        self.load_proxies()
-        self.stats = {
-            "requests": 0,
-            "success": 0,
-            "blocked": 0,
-            "start_time": time.time(),
-        }
-        self.pipeline = None
-        self.max_retries = 3  # Reduced from 5 to 3
-        self.headers = None  # Cache headers
-        self.cookie_refresh_count = 0
-        self.max_cookie_refresh = 3  # Only refresh cookies 3 times
-
-    @classmethod
-    def from_crawler(cls, crawler, *args, **kwargs):
-        spider = super().from_crawler(crawler, *args, **kwargs)
-        spider.max_retries = crawler.settings.getint("RETRY_TIMES", 3)
-        return spider
-
-    def load_proxies(self):
-        """Load proxies from JSON configuration file"""
-        proxy_file_path = (
-            r"C:\Users\parth.khatri\Desktop\github\nykaa-scrapy\nykaa\proxyList.json"
-        )
-        proxies = ProxyLoader.load_from_json_file(proxy_file_path)
-
-        if proxies:
-            self.proxy_manager.load_proxies(proxies)
-            self.logger.info(f"Proxy pool initialized with {len(proxies)} proxies")
-
-    def _get_headers(self, refresh_cookies=False):
-        """
-        Generate request headers with cookies - uses cached headers when possible
-        """
-        if refresh_cookies or not self.headers:
-            self.cookie_refresh_count += 1
-            self.logger.info(
-                f"Refreshing cookies (attempt {self.cookie_refresh_count}/{self.max_cookie_refresh})"
-            )
-
-            if self.cookie_refresh_count > self.max_cookie_refresh:
-                self.logger.warning(
-                    "Max cookie refresh attempts reached - using existing cookies"
-                )
-                refresh_cookies = False
-
-            cookies, _ = self.cookie_manager.fetch_nykaa_cookies_and_headers(
-                refresh_cookies
-            )
-            cookie_string = self.cookie_manager.get_cookie_string(cookies)
-            self.headers = self.cookie_manager.get_full_headers(cookie_string)
-        else:
-            # Use cached headers
-            cookies = self.cookie_manager.get_cookies()
-            cookie_string = self.cookie_manager.get_cookie_string(cookies)
-            if not self.headers:
-                self.headers = self.cookie_manager.get_full_headers(cookie_string)
-
-        return self.headers
+    default_max_retries = 3
 
     async def start(self):
         """Initialize scraping process"""
@@ -134,18 +66,15 @@ class GetProductUrlsSpider(scrapy.Spider):
                 errback=self.handle_error,
             )
 
-    def parse(self, response):
+    def get_log_identifier(self, meta):
+        return f"category={meta.get('child', 'unknown')} page={meta.get('page', 1)}"
+
+    def mark_item_pending(self, meta):
+        if self.pipeline:
+            self.pipeline.mark_category_pending(meta["child_url"])
+
+    def parse_success(self, response):
         meta = response.meta
-        self.stats["requests"] += 1
-
-        if response.status == 200:
-            return self._extract_products(response, meta)
-        elif response.status in [403, 429]:
-            return self._handle_blocked(response, meta)
-        elif response.status >= 500:
-            return self._handle_server_error(response, meta)
-
-    def _extract_products(self, response, meta):
         listing_data = PreloadedStateExtractor.extract(response.text)
         if not listing_data:
             self.logger.warning(f"No preloaded state found for: {meta['child']}")
@@ -189,83 +118,13 @@ class GetProductUrlsSpider(scrapy.Spider):
                 f"({self.stats['success']} total products, {total_pages} pages)"
             )
 
-    def _handle_blocked(self, response, meta):
-        self.stats["blocked"] += 1
-        retry_count = meta.get("retry_count", 0)
-
-        if retry_count >= self.max_retries:
-            self.logger.error(
-                f"Max retries exceeded for {meta['child']} page {meta['page']}"
-            )
-            if self.pipeline:
-                self.pipeline.mark_category_pending(meta["child_url"])
-            return
-
-        wait_time = 2**retry_count
-        self.logger.warning(
-            f"Request blocked (status {response.status}) for {meta['child']} "
-            f"page {meta['page']} - retry {retry_count + 1}/{self.max_retries} in {wait_time}s"
-        )
-
-        time.sleep(wait_time)
-
-        # Only refresh cookies on first retry, then use cached
-        refresh = retry_count == 0
-        headers = self._get_headers(refresh_cookies=refresh)
-
-        return scrapy.Request(
-            url=response.url,
-            headers=headers,
-            callback=self.parse,
-            meta={
-                **meta,
-                "retry_count": retry_count + 1,
-                "proxy": self.proxy_manager.get_proxy(),
-            },
-            dont_filter=True,
-            errback=self.handle_error,
-        )
-
-    def _handle_server_error(self, response, meta):
-        """Handle server errors"""
-        retry_count = meta.get("retry_count", 0)
-
-        if retry_count >= self.max_retries:
-            self.logger.error(
-                f"Max retries exceeded for {meta['child']} page {meta['page']}"
-            )
-            if self.pipeline:
-                self.pipeline.mark_category_pending(meta["child_url"])
-            return
-
-        wait_time = 2**retry_count
-        self.logger.warning(
-            f"Server error (status {response.status}) for {meta['child']} "
-            f"page {meta['page']} - retry {retry_count + 1}/{self.max_retries} in {wait_time}s"
-        )
-
-        time.sleep(wait_time)
-
-        return scrapy.Request(
-            url=response.url,
-            headers=self.headers,  # Use cached headers, don't refresh
-            callback=self.parse,
-            meta={
-                **meta,
-                "retry_count": retry_count + 1,
-                "proxy": self.proxy_manager.get_proxy(),
-            },
-            dont_filter=True,
-            errback=self.handle_error,
-        )
-
     def _build_next_page_request(self, response, meta, next_page):
         """Build request for next page"""
         next_url = URLBuilder.build_page_url(response.url, next_page)
 
         return scrapy.Request(
             url=next_url,
-            headers=self.headers,  # Use cached headers
+            headers=self.headers,
             callback=self.parse,
             meta={
                 **meta,
@@ -275,47 +134,3 @@ class GetProductUrlsSpider(scrapy.Spider):
             },
             errback=self.handle_error,
         )
-
-    def handle_error(self, failure):
-        """Handle request failures"""
-        request = failure.request
-        meta = request.meta
-        retry_count = meta.get("retry_count", 0)
-
-        self.logger.error(
-            f"Request failed for {meta['child']} page {meta['page']}: {failure.value}"
-        )
-
-        if retry_count < self.max_retries:
-            return scrapy.Request(
-                url=request.url,
-                headers=self.headers,  # Use cached headers
-                callback=self.parse,
-                meta={
-                    **meta,
-                    "retry_count": retry_count + 1,
-                    "proxy": self.proxy_manager.get_proxy(),
-                },
-                dont_filter=True,
-                errback=self.handle_error,
-            )
-        else:
-            self.logger.error(
-                f"Max retries exceeded for {meta['child']} page {meta['page']}"
-            )
-            if self.pipeline:
-                self.pipeline.mark_category_pending(meta["child_url"])
-
-    def closed(self, reason):
-        """Spider shutdown handler"""
-        elapsed = time.time() - self.stats["start_time"]
-
-        self.logger.info("=" * 60)
-        self.logger.info("SCRAPING COMPLETED - FINAL STATISTICS")
-        self.logger.info("=" * 60)
-        self.logger.info(f"Total requests processed: {self.stats['requests']}")
-        self.logger.info(f"Products scraped: {self.stats['success']}")
-        self.logger.info(f"Blocked requests: {self.stats['blocked']}")
-        self.logger.info(f"Request rate: {self.stats['requests']/elapsed:.2f} req/s")
-        self.logger.info(f"Elapsed time: {elapsed:.2f} seconds")
-        self.logger.info("=" * 60)
